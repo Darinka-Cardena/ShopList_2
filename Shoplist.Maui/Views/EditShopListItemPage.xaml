@@ -10,12 +10,12 @@
     <Grid
         Padding="16,0">
         <VerticalStackLayout
-            Spacing="8">
+            Spacing="10">
             <Label
                 Text="Articulo a comprar"/>
             <Entry
                 Text="{Binding Path=Item.Nombre}"
-                Placeholder="Ejemplo:Manzanas"
+                Placeholder="Ejemplo:Fresas"
                 BackgroundColor="WhiteSmoke"
                 TextColor="HotPink"/>
             <Label
